@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Infinite Beauty</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+/* ===== Global ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Roboto',sans-serif;
+  color:#333;
+  line-height:1.6;
+  background:#fff;
+  overflow-x:hidden;
+}
+h1,h2,h3{
+  font-family:'Playfair Display',serif;
+  font-weight:600;
+  letter-spacing:1px;
+}
+section{
+  padding:90px 20px;
+  max-width:1300px;
+  margin:auto;
+}
+img{max-width:100%;display:block;border-radius:10px;}
+a{text-decoration:none;color:inherit}
+
+/* ===== Artistic Nav ===== */
+nav{
+  position:fixed;
+  top:0;left:0;width:100%;
+  background:rgba(30,0,40,0.8);
+  backdrop-filter:blur(6px);
+  z-index:999;
+  display:flex;
+  justify-content:center;
+}
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:40px;
+  padding:18px 0;
+}
+nav li a{
+  color:#fff;
+  font-weight:500;
+  font-size:1rem;
+  transition:color 0.3s;
+}
+nav li a:hover{color:#e0b3ff;}
+
+/* ===== Hero ===== */
+ .hero{
+ height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ color:#fff;
+ background: linear-gradient(135deg, rgba(70,0,100,0.6), rgba(0,0,50,0.6)), url('https://images.unsplash.com/photo-1610407897026-c26d299c24c5?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+ background-attachment:fixed;
+ }
+ .hero-content{animation:fadeInUp 2s ease forwards;}
+ .hero h1{font-size:3.5rem;margin-bottom:10px;text-shadow:0 4px 15px rgba(0,0,0,0.6);} 
+.hero p{font-size:1.3rem;opacity:0.9;}
+
+
+
+
+/* ===== Grid Cards ===== */
+.services-grid,
+.gallery-grid,
+.cert-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+  margin-top:40px;
+}
+.card{
+  background:linear-gradient(160deg,#fdfbfb 0%, #ebedee 100%);
+  border-radius:15px;
+  padding:25px;
+  text-align:center;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  transition:transform 0.3s;
+}
+.card:hover{transform:translateY(-5px);}
+.card h3{margin-bottom:10px;color:#8e44ad;}
+
+/* ===== Makeups Gallery ===== */
+.gallery-item{
+  position:relative;
+  overflow:hidden;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+.gallery-item img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  transition:transform 0.4s;
+}
+.gallery-item:hover img{transform:scale(1.08);}
+.gallery-caption{
+  position:absolute;
+  bottom:0;width:100%;
+  background:rgba(0,0,0,0.5);
+  color:#fff;
+  text-align:center;
+  padding:10px;
+}
+
+/* ===== Contact ===== */
+.contact{
+  background:#8e44ad;
+  color:#fff;
+  text-align:center;
+}
+.contact p{margin:10px 0;font-size:1.1rem;}
+.contact a{color:#ffe;}
+.contact a:hover{text-decoration:underline;}
+
+/* ===== Footer ===== */
+footer{
+  background:#222;
+  color:#bbb;
+  text-align:center;
+  padding:20px;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeInUp{
+  0%{opacity:0;transform:translateY(40px);}
+  100%{opacity:1;transform:translateY(0);}
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#makeups">Makeups</a></li>
+    <li><a href="#hairstyling">Hair Styling</a></li>
+    <li><a href="#cosmetics">Cosmetics</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>Infinite Beauty</h1>
+    <p>Makeup • Beautician • Hairdresser • Hair Removal</p>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services-grid">
+    <div class="card">
+      <h3>Makeup</h3>
+      <p>Flawless, radiant looks for your big day using premium products and expert techniques.</p>
+    </div>
+    <div class="card">
+      <h3>Beautician</h3>
+      <p>Professionals in this field consult with clients, offer advice on beauty products and trends.</p>
+    </div>
+    <div class="card">
+      <h3>Threading/Waxing</h3>
+      <p>Eyebrow threading, Full Face Threading, Upper and Lower lips Threading, Underarm, Full leg, Half leg, Bikini, Full hand or to elbow professional settings.</p>
+    </div>
+    <div class="card">
+      <h3>Hairstyling & Dressing</h3>
+      <p>Professional hair styling and complete outfit coordination for any occasion.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Makeups Gallery -->
+<section id="makeups">
+  <h2>Makeup Styles</h2>
+  <p>Browse a selection of Siyaa’s signature looks.</p>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\bridal-makeup-3.jpg" alt="Bridal Makeup">
+      <div class="gallery-caption">Bridal Elegance</div>
+    </div>
+    <div class="gallery-item">
+      <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\hd glam.jpg" alt="HD Glam">
+      <div class="gallery-caption">HD Glam</div>
+    </div>
+    <div class="gallery-item">
+      <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\neutral real.jpg" alt="Neutral Glam">
+      <div class="gallery-caption">Neutral Glam</div>
+    </div>
+    <div class="gallery-item">
+      <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\light makeup.jpg" alt="Light Makeup">
+      <div class="gallery-caption">Light Makeup</div>
+    </div>
+  </div>
+</section>
+
+<!-- Hair Styling -->
+<section id="hairstyling">
+  <h2>Hair Styling</h2>
+  <p>Choose from elegant classics or request a custom style.</p>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\haute coiffure.jpg" alt="High Hairstyling">
+      <div class="gallery-caption">High Hairstyling</div>
+    </div>
+    <div class="gallery-item">
+      <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\curls hairstyle.jpg" alt="Curls">
+      <div class="gallery-caption">Curls</div>
+    </div>
+    <div class="gallery-item">
+      <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\brushing.jpg" alt="Brushing">
+      <div class="gallery-caption">Brushing</div>
+    </div>
+    <div class="gallery-item">
+      <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\different hairstyles.jpg" alt="Custom Request">
+      <div class="gallery-caption">Any Particular Style on Request</div>
+    </div>
+  </div>
+</section>
+
+<!-- Cosmetics & Beauty Advisor -->
+<section id="cosmetics">
+  <h2>Cosmetics & Skin Care</h2>
+  <p>Comprehensive beauty advisor services for healthy, glowing skin.</p>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\facial whitening.jpeg" alt="Facial Whitening">
+      <div class="gallery-caption">Facial Whitening</div>
+    </div>
+    <div class="gallery-item">
+      <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\pigmentation.jpg" alt="Pigmentation Treatment">
+      <div class="gallery-caption">Pigmentation Treatment</div>
+    </div>
+    <div class="gallery-item">
+      <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\deep cleansing.png" alt="Deep Cleansing">
+      <div class="gallery-caption">Deep Cleansing & Hydration</div>
+    </div>
+    <div class="gallery-item">
+      <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\facial+massage.webp" alt="Custom Care">
+      <div class="gallery-caption">Personalised Skin Care Guidance</div>
+    </div>
+  </div>
+</section>
+
+<!-- Certificates -->
+<section id="certificates" class="certificates">
+  <h2>Certificates & Achievements</h2>
+  <p>Celebrating Siyaa’s growth and dedication as a makeup artist.</p>
+  <ul>
+    <li>Advanced Bridal Makeup – ABC Academy – 2024</li>
+    <li>Professional Skincare & Beauty Therapy – XYZ Institute – 2023</li>
+    <!-- Add more certificates as needed -->
+  </ul>
+  <div class="cert-grid">
+    <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\IMG_8955.JPG" alt="Certificate 1">
+    <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\infinite beauty logo.jpg" alt="Certificate 2">
+    <img src="C:\Users\NP\Desktop\Siyaa Makeup Artist\images\IMG_8955.JPG" alt="Certificate 3">
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+  <h2>Contact Siyaa</h2>
+  <p>Call or WhatsApp: <a href="https://wa.me/23058868866">58868866</a> | <a href="https://wa.me/23057866872">57866872</a></p>
+  <p>Email: <a href="mailto:ghawsiya07@gmail.com">ghawsiya07@gmail.com</a></p>
+  <p>Book an appointment and experience Siyaa’s artistic touch.</p>
+</section>
+
+<footer>
+  &copy; 2025 Siyaa Makeup Artist – All Rights Reserved
+</footer>
+</body>
+</html>
